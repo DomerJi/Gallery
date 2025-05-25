@@ -11,4 +11,4 @@
 
 #列数缩放范围支持【1~9+】出现在屏幕的列数越多绘制越慢[GalleryLayoutManger]
 
-(''int[] steps = new int[]{1, 2, 4, 6, 8};')
+int[] steps = new int[]{1, 2, 4, 6, 8};

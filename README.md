@@ -1,5 +1,4 @@
-![效果图](https://github.com/DomerJi/Gallery/blob/master/20250525-132819.gif)
-
+![效果图](20250525-132819.gif)
 仿三星相册：相册列数实时跟随手势缩放进行变化，GridLayoutManger结合RecylerView 实现。
 
 两个类实现：GalleryRecyclerView和GalleryLayoutManger

@@ -1,4 +1,4 @@
-![效果图](https://github.com/DomerJi/Gallery/new/master/20250525-132819.gif)
+![效果图](https://github.com/DomerJi/Gallery/blob/master/20250525-132819.gif)
 
 两个类实现：GalleryRecyclerView和GalleryLayoutManger
 
@@ -8,7 +8,7 @@
 
 3、修改列数 
 
- /**
-  * 列数缩放范围支持【1~9+】出现在屏幕的列数越多绘制越慢
-  */
-  int[] steps = new int[]{1, 2, 4, 6, 8};
+
+#列数缩放范围支持【1~9+】出现在屏幕的列数越多绘制越慢[GalleryLayoutManger]
+
+(''int[] steps = new int[]{1, 2, 4, 6, 8};')
